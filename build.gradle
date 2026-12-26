@@ -1,6 +1,6 @@
 buildscript {
     ext {
-        springBootVersion = '4.2.0'
+        springBootVersion = '4.2.1'
         springDepMgmtVersion = '1.1.7'
         kotlinVersion = '2.5.0'
     }
